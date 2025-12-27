@@ -1,0 +1,30 @@
+{
+  "name": "week10-miniproject",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/AaronPrimmer/Week10-MiniProject#readme",
+  "bugs": {
+    "url": "https://github.com/AaronPrimmer/Week10-MiniProject/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AaronPrimmer/Week10-MiniProject.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  },
+  "dependencies": {
+    "inquirer": "^8.2.4"
+  }
+}
